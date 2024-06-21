@@ -209,6 +209,9 @@ dir = Direction(1);
 // Creates a simple tuple.
 let tup = (1, 2, 3);
 
+// Elements are accessed as attributes.
+print(tup.1);
+
 // Tuple comprehension, applies an operation on every element and creates a new tuple.
 let squared = (n * n for n in tup);
 
