@@ -31,7 +31,7 @@ Implements generators.
     - `skip() -> Gen` - Create a generator, skipping one value.
     - `skip_n(n: num) -> Gen` - Create a generator, skipping `n` values.
 
-## `std::math`
+## `std:math`
 
 Implements vectors and matrices.
 
