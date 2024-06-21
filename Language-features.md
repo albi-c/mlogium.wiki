@@ -202,6 +202,13 @@ print(dir.value);
 // Enums can be constructed from numbers.
 // Warning: this is unchecked, name lookup with an invalid value will cause undefined behavior!
 dir = Direction(1);
+
+fn func(d: Direction) {
+    ...
+}
+// The enum name can be omitted when calling specifying a function parameter that takes an enum.
+// This also works for builtin enums.
+func(::RIGHT);
 ```
 
 ## Tuples
