@@ -75,25 +75,25 @@ Nicer API for markers (`makemarker`, `setmarker` functions).
     - `quad(id: num, x: num, y: num, replace: num) -> Marker`
   - methods:
     - `remove()`
-    - `world(enabled: num)`
-    - `minimap(enabled: num)`
-    - `autoscale(enabled: num)`
-    - `pos(x: num, y: num)`
-    - `endPos(x: num, y: num)`
-    - `drawLayer(layer: num)`
-    - `color(color: num)`
-    - `radius(radius: num)`
-    - `stroke(width: num)`
-    - `rotation(angle: num)`
-    - `shape(sides: num, fill: num, outline: num)`
-    - `arc(start: num, end: num)`
-    - `flushText(fetch: num)`
-    - `fontSize(size: num)`
-    - `textHeight(height: num)`
-    - `labelFlags(background: num, outline: num)`
-    - `texture(name: str)`
-    - `texturePrintFlush()`
-    - `textureSize(width: num, height: num)`
-    - `posi(index: num, x: num, y: num)`
-    - `uvi(index: num, x: num, y: num)`
-    - `colori(index: num, color: num)`
+    - `world(enabled: num) -> Marker`
+    - `minimap(enabled: num) -> Marker`
+    - `autoscale(enabled: num) -> Marker`
+    - `pos(x: num, y: num) -> Marker`
+    - `endPos(x: num, y: num) -> Marker`
+    - `drawLayer(layer: num) -> Marker`
+    - `color(color: num) -> Marker`
+    - `radius(radius: num) -> Marker`
+    - `stroke(width: num) -> Marker`
+    - `rotation(angle: num) -> Marker`
+    - `shape(sides: num, fill: num, outline: num) -> Marker`
+    - `arc(start: num, end: num) -> Marker`
+    - `flushText(fetch: num) -> Marker`
+    - `fontSize(size: num) -> Marker`
+    - `textHeight(height: num) -> Marker`
+    - `labelFlags(background: num, outline: num) -> Marker`
+    - `texture(name: str) -> Marker`
+    - `texturePrintFlush() -> Marker`
+    - `textureSize(width: num, height: num) -> Marker`
+    - `posi(index: num, x: num, y: num) -> Marker`
+    - `uvi(index: num, x: num, y: num) -> Marker`
+    - `colori(index: num, color: num) -> Marker`
