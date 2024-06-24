@@ -58,3 +58,42 @@ Implements vectors and matrices.
     - `identity() -> MatN`
   - methods:
     - `mul(vec: VecN) -> VecN`
+
+## `std:marker`
+
+Nicer API for markers (`makemarker`, `setmarker` functions).
+
+### Structures
+- `Marker`
+  - static methods:
+    - `shapeText(id: num, x: num, y: num, replace: num) -> Marker`
+    - `point(id: num, x: num, y: num, replace: num) -> Marker`
+    - `shape(id: num, x: num, y: num, replace: num) -> Marker`
+    - `text(id: num, x: num, y: num, replace: num) -> Marker`
+    - `line(id: num, x: num, y: num, replace: num) -> Marker`
+    - `texture(id: num, x: num, y: num, replace: num) -> Marker`
+    - `quad(id: num, x: num, y: num, replace: num) -> Marker`
+  - methods:
+    - `remove()`
+    - `world(enabled: num)`
+    - `minimap(enabled: num)`
+    - `autoscale(enabled: num)`
+    - `pos(x: num, y: num)`
+    - `endPos(x: num, y: num)`
+    - `drawLayer(layer: num)`
+    - `color(color: num)`
+    - `radius(radius: num)`
+    - `stroke(width: num)`
+    - `rotation(angle: num)`
+    - `shape(sides: num, fill: num, outline: num)`
+    - `arc(start: num, end: num)`
+    - `flushText(fetch: num)`
+    - `fontSize(size: num)`
+    - `textHeight(height: num)`
+    - `labelFlags(background: num, outline: num)`
+    - `texture(name: str)`
+    - `texturePrintFlush()`
+    - `textureSize(width: num, height: num)`
+    - `posi(index: num, x: num, y: num)`
+    - `uvi(index: num, x: num, y: num)`
+    - `colori(index: num, color: num)`
