@@ -29,7 +29,8 @@
 `sin`, `cos`, `tan`, `asin`, `acos`, `atan`
 
 ## Enums
-*value lists for long enums are [here](https://github.com/albi-c/mlogium/blob/master/mlogium/enums.py)*
+*value lists for long enums are [here](https://github.com/albi-c/mlogium/blob/master/mlogium/enums.py)*  
+*hyphens in value names are replaced with underscores for access - `ItemType::surge_alloy` -> `@surge-alloy`*
 - `BlockType` - *ENUM_BLOCKS*
 - `ItemType` - *ENUM_ITEMS*
 - `LiquidType` - *ENUM_LIQUIDS*
@@ -40,6 +41,7 @@
 - `LocateType` - core, storage, generator, turret, factory, repair, battery, reactor
 - `Status` - *ENUM_STATUS*
 - `Property` - x, y, rotation, flag, health, totalPower
+- `Weather` - snowing, rain, sandstorm, sporestorm, fog, suspend-particles
 
 ## Functions and subcommand functions
 - `read(memory_cell: Block, address: num) -> num`
@@ -57,6 +59,7 @@
   - `triangle(x1: num, y1: num, x2: num, y2: num, x3: num, y3: num)`
   - `image(x: num, y: num, image: Content, size: num, rotation: num)`
 - `print(value: any)`
+- `format(value: any)`
 
 - `drawflush(display: Block)`
 - `printflush(message: Block)`
@@ -132,6 +135,8 @@
 - `status`
   - `apply(status: Status, unit: Unit, duration: num)`
   - `clear(status: Status, unit: Unit)`
+- `weathersense(weather: Weather) -> num`
+- `weatherset(weather: Weather, state: num)`
 - `spawnwave(x: num, y: num, natural: num)`
 - `setrule`
   - `mapArea(x: num, y: num, width: num, height: num)`
@@ -176,3 +181,30 @@
 - `getflag(flag: str) -> num`
 - `setflag(flag: str, value: num)`
 - `setprop(property: Property | ItemType | LiquidType, object: Block | Unit, value: num)`
+- `makemarker`
+  - `<type>(id: num, x: num, y: num, replace: num)`
+    - shapeText, point, shape, text, line, texture, quad
+- `setmarker`
+  - `remove(id: num)`
+  - `world(id: num, enabled: num)`
+  - `minimap(id: num, enabled: num)`
+  - `autoscale(id: num, enabled: num)`
+  - `pos(id: num, x: num, y: num)`
+  - `endPos(id: num, x: num, y: num)`
+  - `drawLayer(id: num, layer: num)`
+  - `color(id: num, color: num)`
+  - `radius(id: num, radius: num)`
+  - `stroke(id: num, width: num)`
+  - `rotation(id: num, angle: num)`
+  - `shape(id: num, sides: num, fill: num, outline: num)`
+  - `arc(id: num, start: num, end: num)`
+  - `flushText(id: num, fetch: num)`
+  - `fontSize(id: num, size: num)`
+  - `textHeight(id: num, height: num)`
+  - `labelFlags(id: num, background: num, outline: num)`
+  - `texture(id: num, printFlush: num, name: str)`
+  - `textureSize(id: num, width: num, height: num)`
+  - `posi(id: num, index: num, x: num, y: num)`
+  - `uvi(id: num, index: num, x: num, y: num)`
+  - `colori(id: num, index: num, color: num)`
+- `localeprint(name: str)`
