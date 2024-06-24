@@ -1,17 +1,17 @@
 ## Comments
-```javascript
+```rust
 // This is a comment.
 ```
 
 ## Variable declarations
-```javascript
+```rust
 let x = 1;
 let s: str = "a";
 const y = 2;
 ```
 
 ## Blocks
-```javascript
+```rust
 let x = {
     let y = 2;
     // Omit the semicolon to return a value from the block.
@@ -20,7 +20,7 @@ let x = {
 ```
 
 ## Control flow
-```javascript
+```rust
 if condition {
     ...
 } else {
@@ -42,7 +42,7 @@ for value in iterable {
 ```
 
 ## Scopes
-```javascript
+```rust
 let x = 1;
 // Create a new scope. Variables can be shadowed.
 scope {
@@ -58,14 +58,14 @@ print(y);
 
 ## Iterables
 ### Ranges
-```javascript
+```rust
 // Create and iterate over a range from 0 (inclusive) to 10 (exclusive).
 for i in 0..10 {
     ...
 }
 ```
 ### Generators
-```javascript
+```rust
 // Generators are implemented as pairs of lambdas.
 // The first one returns the next value.
 // The second one checks if a value is available.
@@ -73,7 +73,7 @@ for i in 0..10 {
 ```
 
 ## Functions
-```javascript
+```rust
 fn add(a: num, b: num) -> num {
     return a + b;
 }
@@ -91,7 +91,7 @@ fn mul(&a, &b) {
 ```
 
 ### Lambdas
-```javascript
+```rust
 let add = |a: num, b: num| -> num { a + b };
 
 // Brackets can be omitted in lambdas with only a single statement.
@@ -112,14 +112,14 @@ let count_2 = ||[&j] { j += 1; j };
 ```
 
 ## Macros
-```javascript
+```rust
 // Imports a file. To use the standard library, add an "std:" prefix - for example "std:math"
 #import("library.mu");
 #import("std:math");
 ```
 
 ## Structures
-```javascript
+```rust
 struct Base {
     let x: num;
     let y: num;
@@ -180,7 +180,7 @@ let wrapped_generic = GenericWrapper((1, 2, "a"));
 ```
 
 ## Enums
-```javascript
+```rust
 enum Direction {
     UP, DOWN, LEFT, RIGHT
 }
@@ -212,7 +212,7 @@ func(::RIGHT);
 ```
 
 ## Tuples
-```javascript
+```rust
 // Creates a simple tuple.
 let tup = (1, 2, 3);
 
@@ -238,7 +238,7 @@ print(tup[idx]);
 ```
 
 ## Memory cell access
-```javascript
+```rust
 let cell = ExternBlock::cell1;
 
 cell[10] = 1;
