@@ -42,6 +42,7 @@
 - `Status` - *ENUM_STATUS*
 - `Property` - x, y, rotation, flag, health, totalPower
 - `Weather` - snowing, rain, sandstorm, sporestorm, fog, suspend-particles
+- `MarkerType` - shapeText, point, shape, text, line, texture, quad
 
 ## Functions and subcommand functions
 - `read(memory_cell: Block, address: num) -> num`
@@ -181,9 +182,7 @@
 - `getflag(flag: str) -> num`
 - `setflag(flag: str, value: num)`
 - `setprop(property: Property | ItemType | LiquidType, object: Block | Unit, value: num)`
-- `makemarker`
-  - `<type>(id: num, x: num, y: num, replace: num)`
-    - shapeText, point, shape, text, line, texture, quad
+- `makemarker(type: MarkerType, id: num, x: num, y: num, replace: num)`
 - `setmarker`
   - `remove(id: num)`
   - `world(id: num, enabled: num)`
