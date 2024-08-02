@@ -15,7 +15,7 @@ Implements streams.
     - `has() -> num` - Check if a value is available.
     - `map(f: fn(?) -> ?) -> Stream` - Create a stream with `f` called on each of the values.
     - `map(f: fn(?, ...) -> ?) -> Stream` - Create a stream with `f` called on each of the values, unpacking them as parameters.
-    - `zip(g: Stream) -> Stream` - Create a stream of tuples with values zipped from this generator and `g`.
+    - `zip(g: Stream) -> Stream` - Create a stream of tuples with values zipped from this stream and `g`.
     - `enumerate() -> Stream` - Create a stream if tuples with indices and values.
     - `peek(f: fn(?) -> ()) -> Stream` - Create a stream. When a value is taken, `f` is called on it.
     - `foreach(f: fn(?) -> ())` - Call `f` on each value, consuming all values.
