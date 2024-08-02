@@ -24,6 +24,12 @@
 ## Special values
 - `ExternBlock` - creates references to linked blocks - for example `ExternBlock::message1`
 
+## Special functions
+- `typeof(value)` - Get the type of a value.
+- `#import(name: str)` - Return an anonymous namespace with the imported file. Use the `std:` prefix to import from the standard library.
+- `#use(namespace)` - Import a namespace into the current scope.
+- `#static_assert(cond: num, message: str)` - Assert than `cond` is truthy at compile time.
+
 ## Mathematical functions
 `max`, `min`, `angle`, `len`, `noise`, `abs`, `log`, `log10`, `floor`, `ceil`, `sqrt`, `rand`,  
 `sin`, `cos`, `tan`, `asin`, `acos`, `atan`
