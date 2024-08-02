@@ -64,12 +64,22 @@ for i in 0..10 {
     ...
 }
 ```
-### Generators
+### Structs
 ```rust
-// Generators are implemented as pairs of lambdas.
+// Structures can implement the '@iter' function which returns a tuple of two functions.
 // The first one returns the next value.
 // The second one checks if a value is available.
+// This makes them iterable using for loops.
 
+struct Iterable {
+    fn @iter() {
+        (|| { ... }, || { ... })
+    }
+}
+let instance = Iterable();
+for value in instance {
+    ...
+}
 ```
 
 ## Functions
@@ -111,11 +121,11 @@ let j = 0;
 let count_2 = ||[&j] { j += 1; j };
 ```
 
-## Macros
+## Special functions
 ```rust
-// Imports a file. To use the standard library, add an "std:" prefix - for example "std:math"
+// Imports a file. To use the standard library, add the "std:" prefix - for example "std:stream"
 #import("library.mu");
-#import("std:math");
+#import("std:stream");
 ```
 
 ## Structures
@@ -158,25 +168,14 @@ struct Child : Base {
 // Requires values for the base constructor.
 let child_instance = Child(1, 2, 3);
 
-// Wraps a number.
-struct MyNumber of num {
-    fn add(n: num) -> MyNumber {
-        // Has the same operations as a number.
-        MyNumber(self + n)
+// Structures can be anonymous - useful for implementing generics.
+fn Container(&type) {
+    struct {
+        let value: type;
     }
 }
-
-let wrapped_num = MyNumber(3);
-
-// Wraps a generic type.
-struct GenericWrapper of ? {
-    fn print() {
-        print(self);
-    }
-}
-
-// Can wrap any type.
-let wrapped_generic = GenericWrapper((1, 2, "a"));
+const NumContainer = Container(num);
+let num_in_container = NumContainer(10);
 ```
 
 ## Enums
@@ -209,6 +208,21 @@ fn func(d: Direction) {
 // The enum name can be omitted when calling specifying a function parameter that takes an enum.
 // This also works for builtin enums.
 func(::RIGHT);
+```
+
+## Namespaces
+```rust
+namespace MyNamespace {
+    fn func() {
+        ...
+    }
+    struct Struct {
+        ...
+    }
+}
+
+MyNamespace::func();
+let s: MyNamespace::Struct = ...;
 ```
 
 ## Tuples
