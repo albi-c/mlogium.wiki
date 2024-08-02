@@ -22,7 +22,7 @@
 - `_` - a value used for discarding results, any type can be assigned
 
 ## Special values
-- `ExternBlock` - creates references to linked blocks - for example `ExternBlock::message`
+- `ExternBlock` - creates references to linked blocks - for example `ExternBlock::message1`
 
 ## Mathematical functions
 `max`, `min`, `angle`, `len`, `noise`, `abs`, `log`, `log10`, `floor`, `ceil`, `sqrt`, `rand`,  
